@@ -13,10 +13,10 @@ void DS18Innen()//Daten vom DS18Innen abrufen
 {
   Innen.requestTemperatures();
   delay(500);
-  temp_i = Innen.getTempCByIndex(0)-2;
+  temp_i = Innen.getTempCByIndex(0);
   if (temp_i == DEVICE_DISCONNECTED_C)
   {
-  temp_i = Innen.getTempCByIndex(0)-2;
+  temp_i = Innen.getTempCByIndex(0);
   }
   temp_i = temp_i - 1.5;
 }

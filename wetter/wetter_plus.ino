@@ -1,4 +1,4 @@
-void WetterPlus()
+void MinMax()
 {
   tft.setTextFont(4);
   tft.setTextSize(1);

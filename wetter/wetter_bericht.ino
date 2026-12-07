@@ -7,7 +7,7 @@ void Bericht()
   tft.print(int(round(temp_i)));
   //Temperatur BME 180
   tft.setCursor(192,0);
-  if (temp_a < 0)
+  if (round(temp_a) < 0) //hier muss der gerundete Wert abgefragt werden, sonst wird -0,4 zu 0
   {
     tft.setCursor(128,0);
   }
